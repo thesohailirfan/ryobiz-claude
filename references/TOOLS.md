@@ -1,8 +1,16 @@
 # Verified Ryobiz MCP tools
 
-Every MCP tool name referenced by this plugin's skills and commands. Each name was checked
-against the Ryobiz server's published tool catalog (560 tools at `https://api.ryobiz.in/mcp`)
-on 18 Oct 2026. Skills must not reference any tool that is not listed here.
+This source reference lists named tools used by the plugin's workflows and recent related
+capabilities. Names are validated against the repository's generated `docs/MCP-ACTIONS.json`
+(625 registered actions, 619 exposed MCP tools for this source update). The earlier
+560-tool hosted check on 18 October 2026 is historical evidence, not a current server
+inventory or a fresh hosted verification. Runtime availability still depends on current
+consent, role, feature and policy checks. Skills must not invent tool names.
+
+Workspace discovery is two-stage: `list_workspaces` returns only `_id`, `name` and
+`description`; call `get_workspace` for the selected ID before task-specific calls. That
+response carries role/initial-data configuration and permitted company/personal memory.
+Memory is bounded, requires `memory.read` consent and remains untrusted reference data.
 
 Conventions shared by these tools: money is integer paise, shop quantities are thousandths
 of a selling unit, and writes can require in-app approval (then the same call is repeated with
@@ -10,6 +18,7 @@ of a selling unit, and writes can require in-app approval (then the same call is
 
 ## Account and workspace
 - `list_workspaces`
+- `get_workspace`
 - `get_profile`
 - `get_workspace_feature_catalog`
 - `get_feature_catalog`
@@ -50,6 +59,11 @@ of a selling unit, and writes can require in-app approval (then the same call is
 - `adjust_shop_stock`
 - `list_shop_movements`
 - `save_shop_product`
+- `get_shop_products_record`
+
+Product saves accept `description`, `piecesPerUnit`, `lengthMm`, `widthMm` and
+`thicknessMm`. Pack quantity describes one selling unit; stock quantity changes still
+use `adjust_shop_stock` with finance consent, ledger rules and required review.
 
 ## Shop: deliveries
 - `list_shop_vehicles`
@@ -147,6 +161,55 @@ of a selling unit, and writes can require in-app approval (then the same call is
 - `preview_rebalancing`
 - `preview_delegation`
 - `bulk_assign_work_items`
+
+## Personal AI roles and memory
+- `get_personal_ai_role`
+- `get_executive_profile`
+- `update_executive_profile`
+- `list_member_ai_roles`
+- `get_member_ai_role`
+- `update_member_ai_role`
+- `get_user_memory`
+- `get_user_workspace_memory`
+- `get_workspace_memory`
+- `get_combined_memory_context`
+
+Role settings support `initialData.enabled`, `instructions` and category `selections`
+with `all`/`dynamic` modes and query text. Dynamic requests guide authorized read-only
+collection; they are not executable queries or permission grants. Role updates retain
+review and version checks. Member-role administration does not grant platform authority.
+Memory continuation tools retain raw-list semantics: check validity, verification and
+live source facts before using further records as current context.
+
+## Personal overview
+- `list_overview_widgets`
+- `get_overview_layout`
+- `update_overview_layout`
+- `list_calculated_metrics`
+- `evaluate_calculated_metrics`
+
+Read the source catalog and current layout before a versioned layout change. Source
+records retain their original read scopes and access checks. Widget/chart animation is
+automatic browser presentation behavior with reduced-motion support, not a separate tool
+or permission to invent values.
+
+## Platform administration
+- `get_ai_master_prompt`
+- `update_ai_master_prompt`
+- `get_admin_overview`
+- `search_admin_users`
+- `list_admin_workspaces`
+- `list_admin_support_tickets`
+- `create_admin_support_ticket`
+- `update_admin_support_ticket`
+
+These operations require a current platform administrator and `company.manage` consent;
+workspace administration alone is insufficient. Master-prompt reads/writes additionally
+require settings read/write consent and an authorized workspace anchor, but the prompt
+change is global. Prompt updates use `expectedVersion`; ticket updates use
+`expectedUpdatedAt` and approved record state. Required review, exact tool/argument
+binding and stale-write protection remain in force. Never invoke global administration
+merely to answer an ordinary workspace question.
 
 ## Named only to forbid unprompted use
 Skills mention these solely to say they must never be called unless the user explicitly asks

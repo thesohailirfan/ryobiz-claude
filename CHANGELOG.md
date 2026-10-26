@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — source documentation update, 26 Oct 2026
+
+- Uses two-stage workspace discovery in all skills and commands: lightweight listing, then selected details.
+- Documents authorized AI role, initial-data and company/personal-memory context plus current product, overview and platform-admin tools.
+- Retains existing approval, financial, source-access and credential boundaries; manifest, authentication and release version are unchanged. Previously packaged archives are not refreshed by these source edits.
+
 ## 1.0.5 – 19 Oct 2026
 
 - Removes the README logo and its image files; the directory listing icon is unchanged.

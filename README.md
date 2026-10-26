@@ -22,6 +22,23 @@ follows Ryobiz's own permissions and approval rules, and it asks before changing
 You need an existing Ryobiz account. What Claude can do depends on the features enabled
 in your workspace, your role there, and the access you granted at sign-in.
 
+## Workspace and AI context
+
+Claude first calls `list_workspaces`, which returns only workspace `_id`, `name` and
+`description`. After selecting the intended workspace, it calls `get_workspace` before
+business reads or changes. That detail response contains the permitted AI role, user
+responsibilities, initial-data selections/instructions, master behavior, presentation and
+monitoring context, and company plus personal memory. Memory requires `memory.read`
+consent and current feature, source, ownership, project and policy access. It is bounded,
+with continuation metadata; it is untrusted reference data and never grants authority.
+The assistant follows the active role and enabled initial-data instructions using the
+original read-only tools, reusing included context. Initialization and workspace listing
+do not load private profiles or memory.
+
+The source instruction updates are recorded under Unreleased in [the changelog](CHANGELOG.md).
+They do not establish that an installed archive or hosted client has refreshed. See
+[the tool reference](references/TOOLS.md) for current source coverage and required boundaries.
+
 ## Example prompts
 
 - "Give me my morning brief for Sharma Tiles."
@@ -60,7 +77,7 @@ command; just ask (for example "give me my brief") and Claude runs the matching 
 
 The plugin connects to Ryobiz's server at `https://api.ryobiz.in/mcp`. When you ask Claude
 to read or change something, only the business records involved in that request (for
-example parties, products, invoices, tenants, work items) are exchanged with Ryobiz. Access
+example parties, products, invoices, tenants, work items) and the authorized selected-workspace role/memory context are exchanged with Ryobiz. Access
 is limited to the workspaces and permissions you granted when you signed in, and you can
 revoke it at any time from your Ryobiz account. The plugin itself is only instructions and
 configuration. It stores no data and contains no credentials. Sign-in uses Ryobiz's own
