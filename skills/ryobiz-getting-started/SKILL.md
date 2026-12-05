@@ -3,8 +3,6 @@ name: ryobiz-getting-started
 description: Use when the user is new to Ryobiz, has just connected it, or asks "what can Ryobiz do", "which workspaces do I have", "what's enabled", or how to get started with shop, rental or team features.
 ---
 
-Ryobiz tools: if an operation named here is not in your tool list, run it through its broad tool (`read_<area>`, `change_<area>` or `run_presentation`) with `operation` and `arguments`. `describe_ryobiz_operations` gives its inputs, and the plugin's `references/TOOLS.md` names the broad tool of each operation.
-
 # Ryobiz: getting started
 
 Ryobiz ("Run your own business") is a business operating system for Indian small and

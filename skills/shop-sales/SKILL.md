@@ -3,8 +3,6 @@ name: shop-sales
 description: Use when the user wants to make a quotation, estimate, sales order or GST invoice, record a customer payment or advance, handle a sales return, cancel a bill, or print an invoice in their Ryobiz shop.
 ---
 
-Ryobiz tools: if an operation named here is not in your tool list, run it through its broad tool (`read_<area>`, `change_<area>` or `run_presentation`) with `operation` and `arguments`. `describe_ryobiz_operations` gives its inputs, and the plugin's `references/TOOLS.md` names the broad tool of each operation.
-
 # Shop sales: quotation → order → invoice → payment → print
 
 ## Conventions

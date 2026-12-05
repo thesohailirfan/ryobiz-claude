@@ -36,11 +36,8 @@ reads the data they ask for when the task needs it. There is no mandatory preloa
 simple question gets a direct answer. Initialization and workspace listing do not load
 private profiles or memory.
 
-The server lists a compact set of tools: the most-used operations are separate tools, and
-all other operations run through broad tools (`read_<area>`, `change_<area>` and
-`run_presentation`) with an `operation` name and its `arguments`.
-`describe_ryobiz_operations` gives the inputs of an operation. See
-[the tool reference](references/TOOLS.md) for the broad tool of each operation and the
+Every Ryobiz operation is a separate MCP tool with its own description, input schema and
+annotations. See [the tool reference](references/TOOLS.md) for the operations and the
 required boundaries, and [the changelog](CHANGELOG.md) for changes.
 
 ## Example prompts

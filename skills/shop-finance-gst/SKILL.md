@@ -3,8 +3,6 @@ name: shop-finance-gst
 description: Use when the user asks about profit and loss, cash and bank balance, receivables, payables, who owes money, ageing, expenses, journal entries, trial balance, GST register, GSTR-2B/ITC reconciliation, or bank reconciliation in their Ryobiz shop.
 ---
 
-Ryobiz tools: if an operation named here is not in your tool list, run it through its broad tool (`read_<area>`, `change_<area>` or `run_presentation`) with `operation` and `arguments`. `describe_ryobiz_operations` gives its inputs, and the plugin's `references/TOOLS.md` names the broad tool of each operation.
-
 # Shop finance and GST
 
 Present figures and flag mismatches. **Do not give tax or legal advice.** For a judgement
