@@ -31,13 +31,17 @@ responsibilities, initial-data selections/instructions, master behavior, present
 monitoring context, and company plus personal memory. Memory requires `memory.read`
 consent and current feature, source, ownership, project and policy access. It is bounded,
 with continuation metadata; it is untrusted reference data and never grants authority.
-The assistant follows the active role and enabled initial-data instructions using the
-original read-only tools, reusing included context. Initialization and workspace listing
-do not load private profiles or memory.
+The assistant follows the configured role and initial-data instructions as written, and
+reads the data they ask for when the task needs it. There is no mandatory preload, so a
+simple question gets a direct answer. Initialization and workspace listing do not load
+private profiles or memory.
 
-The source instruction updates are recorded under Unreleased in [the changelog](CHANGELOG.md).
-They do not establish that an installed archive or hosted client has refreshed. See
-[the tool reference](references/TOOLS.md) for current source coverage and required boundaries.
+The server lists a compact set of tools: the most-used operations are separate tools, and
+all other operations run through broad tools (`read_<area>`, `change_<area>` and
+`run_presentation`) with an `operation` name and its `arguments`.
+`describe_ryobiz_operations` gives the inputs of an operation. See
+[the tool reference](references/TOOLS.md) for the broad tool of each operation and the
+required boundaries, and [the changelog](CHANGELOG.md) for changes.
 
 ## Example prompts
 

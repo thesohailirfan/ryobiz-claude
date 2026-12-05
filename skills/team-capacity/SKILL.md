@@ -3,6 +3,8 @@ name: team-capacity
 description: Use when the user asks who is overloaded, who has bandwidth, who should take a task, how loaded a person or team is, or wants to rebalance, reassign or delegate work across their team in Ryobiz.
 ---
 
+Ryobiz tools: if an operation named here is not in your tool list, run it through its broad tool (`read_<area>`, `change_<area>` or `run_presentation`) with `operation` and `arguments`. `describe_ryobiz_operations` gives its inputs, and the plugin's `references/TOOLS.md` names the broad tool of each operation.
+
 # Team capacity and assignment
 
 Load figures are estimates. Work without estimates is reported as "unknown", and you

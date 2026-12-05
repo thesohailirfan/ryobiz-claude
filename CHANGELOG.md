@@ -1,6 +1,17 @@
 # Changelog
 
-## Unreleased — source documentation update, 26 Oct 2026
+## 1.0.6 – 5 Dec 2026
+
+- Follows the compact Ryobiz tool list: the most-used operations are separate tools, and all
+  other operations run through broad tools (`read_<area>`, `change_<area>`,
+  `run_presentation`). Every skill and command says how to call them, and the tool reference
+  names the broad tool of each operation.
+- No mandatory preload: configured role and initial-data instructions are followed as written
+  when the task needs them.
+- Declares the directory listing icon with the `icon` field in `plugin.json`.
+- Includes the source documentation update of 26 Oct 2026 below.
+
+## Source documentation update – 26 Oct 2026
 
 - Uses two-stage workspace discovery in all skills and commands: lightweight listing, then selected details.
 - Documents authorized AI role, initial-data and company/personal-memory context plus current product, overview and platform-admin tools.

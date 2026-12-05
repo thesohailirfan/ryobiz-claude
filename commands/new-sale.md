@@ -3,6 +3,8 @@ description: Start a Ryobiz quotation or invoice. Use when the user wants to quo
 argument-hint: "<customer> <items and quantities> [quote|invoice]"
 ---
 
+Ryobiz tools: if an operation named here is not in your tool list, run it through its broad tool (`read_<area>`, `change_<area>` or `run_presentation`) with `operation` and `arguments`. `describe_ryobiz_operations` gives its inputs, and the plugin's `references/TOOLS.md` names the broad tool of each operation.
+
 Run the Ryobiz **shop-sales** skill workflow for this sale:
 
 $ARGUMENTS

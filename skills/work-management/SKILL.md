@@ -3,6 +3,8 @@ name: work-management
 description: Use when the user mentions projects, tasks, work items, issues, sprints or cycles, milestones, moving a task to done, commenting or mentioning someone, approvals, decisions, risks, or project health in Ryobiz.
 ---
 
+Ryobiz tools: if an operation named here is not in your tool list, run it through its broad tool (`read_<area>`, `change_<area>` or `run_presentation`) with `operation` and `arguments`. `describe_ryobiz_operations` gives its inputs, and the plugin's `references/TOOLS.md` names the broad tool of each operation.
+
 # Work management
 
 ## Conventions

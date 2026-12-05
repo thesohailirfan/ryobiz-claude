@@ -1,15 +1,28 @@
 {
   "name": "ryobiz",
   "displayName": "Ryobiz – Run your own business",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Run shop sales, inventory, deliveries, GST, rental billing and team work in Ryobiz from a conversation with Claude.",
-  "author": { "name": "Ryobiz", "email": "info@ryobiz.in", "url": "https://ryobiz.in" },
+  "author": {
+    "name": "Ryobiz",
+    "email": "info@ryobiz.in",
+    "url": "https://ryobiz.in"
+  },
   "homepage": "https://ryobiz.in",
   "repository": "https://github.com/thesohailirfan/ryobiz-claude",
+  "license": "MIT",
+  "keywords": [
+    "business",
+    "erp",
+    "gst",
+    "inventory",
+    "rental",
+    "invoicing",
+    "india"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://ryobiz.in/docs",
   "supportUrl": "https://ryobiz.in/support",
   "privacyPolicyUrl": "https://ryobiz.in/privacy",
-  "termsOfServiceUrl": "https://ryobiz.in/terms",
-  "license": "MIT",
-  "keywords": ["business", "erp", "gst", "inventory", "rental", "invoicing", "india"]
+  "termsOfServiceUrl": "https://ryobiz.in/terms"
 }

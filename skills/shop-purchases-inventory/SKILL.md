@@ -3,6 +3,8 @@ name: shop-purchases-inventory
 description: Use when the user mentions purchase orders, buying from a supplier, receiving goods (GRN), stock levels, low stock, stock adjustment, damaged or missing goods, stock movement history, or adding/editing products in their Ryobiz shop.
 ---
 
+Ryobiz tools: if an operation named here is not in your tool list, run it through its broad tool (`read_<area>`, `change_<area>` or `run_presentation`) with `operation` and `arguments`. `describe_ryobiz_operations` gives its inputs, and the plugin's `references/TOOLS.md` names the broad tool of each operation.
+
 # Shop purchases and inventory
 
 ## Conventions

@@ -3,6 +3,8 @@ name: daily-brief
 description: Use when the user asks "what's on my plate", "morning brief", "what's overdue", "what needs my attention", "what's pending today", or wants a daily summary across work, approvals, deliveries and rent dues in Ryobiz.
 ---
 
+Ryobiz tools: if an operation named here is not in your tool list, run it through its broad tool (`read_<area>`, `change_<area>` or `run_presentation`) with `operation` and `arguments`. `describe_ryobiz_operations` gives its inputs, and the plugin's `references/TOOLS.md` names the broad tool of each operation.
+
 # Daily brief
 
 A short, prioritised summary of what the user should act on today. It is read-only:
