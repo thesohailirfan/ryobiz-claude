@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.12 – 6 Dec 2026
+
+- Removes `.claude-plugin/icon.png` again. The directory policy refused 1.0.11 because of the
+  image file. The plugin now has only text files: Markdown, JSON and the license.
+
 ## 1.0.11 – 5 Dec 2026
 
 - Adds the listing icon at `.claude-plugin/icon.png` (square PNG, 1080 × 1080 px, 85 KB).
