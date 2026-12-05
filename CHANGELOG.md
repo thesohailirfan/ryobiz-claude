@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7 – 5 Dec 2026
+
+- Removes `documentationUrl`, `supportUrl`, `privacyPolicyUrl` and `termsOfServiceUrl` from
+  `plugin.json`, because released Claude Code builds report them as unknown fields.
+
 ## 1.0.6 – 5 Dec 2026
 
 - Follows the compact Ryobiz tool list: the most-used operations are separate tools, and all
