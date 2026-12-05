@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.10 – 5 Dec 2026
+
+- Restores `documentationUrl`, `supportUrl` and `termsOfServiceUrl` in `plugin.json`, next to
+  `privacyPolicyUrl`. The directory reads these listing fields; Claude Code ignores them.
+
 ## 1.0.9 – 5 Dec 2026
 
 - Removes the listing icon file, which the directory scan flagged. The plugin now has no
