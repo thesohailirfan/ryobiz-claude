@@ -2,6 +2,11 @@
 
 ## 1.0.11 – 5 Dec 2026
 
+- Adds the listing icon at `.claude-plugin/icon.png` (square PNG, 1080 × 1080 px, 85 KB).
+  The directory reads this default path, so `plugin.json` has no `icon` field.
+
+## 1.0.11 – 5 Dec 2026
+
 - Follows the Ryobiz server change: every operation is a separate tool again. The broad tools
   (`read_<area>`, `change_<area>`, `run_presentation`) and `describe_ryobiz_operations` are
   removed, so skills, commands and the tool reference name only the separate tools.
