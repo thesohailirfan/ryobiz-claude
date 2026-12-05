@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.8 – 5 Dec 2026
+
+- Removes the `icon` field from `plugin.json`; the listing icon file is unchanged.
+- Restores `privacyPolicyUrl` in `plugin.json`, which the directory asks for.
+
 ## 1.0.7 – 5 Dec 2026
 
 - Removes `documentationUrl`, `supportUrl`, `privacyPolicyUrl` and `termsOfServiceUrl` from
